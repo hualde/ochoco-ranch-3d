@@ -21,8 +21,8 @@
       rel="stylesheet"
     />
     <script data-goatcounter="https://3dmapshualde.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
-    <script type="module" crossorigin src="./assets/index-DWn-djy7.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-MyNo3a8w.css">
+    <script type="module" crossorigin src="./assets/index-DiE2glYN.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-_2rtVEIK.css">
   </head>
   <body>
     <div id="app">
@@ -308,10 +308,18 @@
           <div class="nav-help-row nav-help-touch"><b>1 finger</b> orbit <i></i> <b>2 fingers</b> move &amp; zoom</div>
           <button id="btn-close-nav-help" title="Dismiss" aria-label="Dismiss controls guide">×</button>
         </div>
+        <div id="brand-bar" class="brand-bar hidden" role="group" aria-label="Try your brand">
+          <span class="brand-bar-label">Your brand</span>
+          <input id="brand-name" type="text" maxlength="34" placeholder="Type your brokerage" aria-label="Your brokerage name" autocomplete="off" />
+          <span id="brand-colors" class="brand-colors"></span>
+          <button id="brand-close" aria-label="Back to the AcreStage brand">×</button>
+        </div>
         <div id="preset-caption" class="preset-caption" aria-live="polite"></div>
         <a class="cta cta-dock" href="https://acrestage.com/#stage-now" target="_blank" rel="noopener">Stage a Listing on AcreStage.com →</a>
         <div class="tools" role="group" aria-label="Tools">
           <button class="chip" id="btn-tour">▶ Auto-Tour</button>
+          <button class="chip chip-contact hidden" id="btn-contact">Contact</button>
+          <button class="chip" id="btn-brand" aria-pressed="false" title="See this scene with your own brand">Your Brand</button>
           <button class="chip" id="btn-measure" aria-pressed="false">Measure</button>
           <button class="chip" id="btn-topo" aria-pressed="false">Topo Lines</button>
           <button class="chip" id="btn-film">Ranch Film</button>
@@ -321,7 +329,7 @@
         </div>
         <nav class="hud-presets" id="presets" aria-label="Camera viewpoints"></nav>
         <footer class="hud-footer">
-          Illustrative boundary from county tax lots; not a legal survey. Independent 3D demo by AcreStage. Data: USGS, USDA, Crook County, <span>© OpenStreetMap contributors</span>
+          Illustrative boundary from county tax lots; not a legal survey. <span class="own-credit">Independent 3D demo by AcreStage.</span> Data: USGS, USDA, Crook County, <span>© OpenStreetMap contributors</span>
         </footer>
       </div>
 
@@ -341,6 +349,29 @@
         <button class="cta" id="btn-record">● Record 60 FPS film</button>
         <div id="studio-status" class="metric-sub">Every frame is drawn in turn, so the film is always 60 FPS. Keep this tab in front.</div>
       </section>
+
+      <!-- Broker contact card -->
+      <div id="contact-modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="contact-name">
+        <div class="modal-card contact-card">
+          <button class="icon-btn modal-close" id="contact-close" aria-label="Close">×</button>
+          <div id="contact-brand" class="contact-brand"></div>
+          <div class="contact-who">
+            <div id="contact-face" class="contact-face"></div>
+            <div>
+              <h2 id="contact-name"></h2>
+              <div id="contact-title" class="modal-sub"></div>
+            </div>
+          </div>
+          <a class="contact-main" id="contact-visit" role="button" tabindex="0">Schedule a Showing</a>
+          <div class="contact-row">
+            <a id="contact-call" role="button" tabindex="0">Call</a>
+            <a id="contact-text" role="button" tabindex="0">Text</a>
+            <a id="contact-email" role="button" tabindex="0">Email</a>
+          </div>
+          <p id="contact-note" class="notice hidden">In your scene, this reaches you directly, with a link to the exact spot the buyer was looking at.</p>
+          <p id="contact-sample" class="contact-sample">Sample card. Yours carries your logo, photo, phone and email.</p>
+        </div>
+      </div>
 
       <!-- Toast Notification -->
       <div id="toast" class="toast hidden"></div>
