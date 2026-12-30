@@ -21,8 +21,8 @@
       rel="stylesheet"
     />
     <script data-goatcounter="https://3dmapshualde.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
-    <script type="module" crossorigin src="./assets/index-m8PRQmo_.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-Bt_SvX-u.css">
+    <script type="module" crossorigin src="./assets/index-D_qPXREb.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-CNGjpFHz.css">
   </head>
   <body>
     <div id="app">
@@ -59,29 +59,34 @@
       </div>
 
       <!-- Top-Left Property Title Card -->
-      <header class="hud-title-card">
-        <a class="hud-brand" href="https://acrestage.com/" target="_blank" rel="noopener"><img src="./favicon.svg" alt="" width="22" height="22" /><span class="brand"><span class="brand-acre">Acre</span><span class="brand-stage">Stage</span></span></a>
+      <header id="title-card" class="hud-title-card">
+        <div class="title-card-top">
+          <a class="hud-brand" href="https://acrestage.com/" target="_blank" rel="noopener"><img src="./favicon.svg" alt="" width="22" height="22" /><span class="brand"><span class="brand-acre">Acre</span><span class="brand-stage">Stage</span></span></a>
+          <button id="btn-toggle-title" class="icon-btn" title="Minimize card" aria-label="Minimize property card" aria-expanded="true">−</button>
+        </div>
         <h1 class="property-name">Ochoco Ranch</h1>
-        <div class="property-meta">Prineville, Crook County, Oregon · $46,000,000</div>
-        <div class="tract-bar" role="group" aria-label="Ranch areas">
-          <button class="tract-btn active" data-tract="">Entire Ranch</button>
-          <button class="tract-btn" data-tract="north">North</button>
-          <button class="tract-btn" data-tract="central">Central</button>
-          <button class="tract-btn" data-tract="east">East</button>
-          <button class="tract-btn" data-tract="southwest">Southwest</button>
+        <div id="title-card-body" class="title-card-body">
+          <div class="property-meta">Prineville, Crook County, Oregon · $46,000,000</div>
+          <div class="tract-bar" role="group" aria-label="Ranch areas">
+            <button class="tract-btn active" data-tract="">Entire Ranch</button>
+            <button class="tract-btn" data-tract="north">North</button>
+            <button class="tract-btn" data-tract="central">Central</button>
+            <button class="tract-btn" data-tract="east">East</button>
+            <button class="tract-btn" data-tract="southwest">Southwest</button>
+          </div>
+          <dl class="title-stats">
+            <div><dt>Acreage</dt><dd id="st-acres">35,132±</dd></div>
+            <div><dt>Elevation</dt><dd id="st-elev">3,536–6,063 ft</dd></div>
+            <div><dt>Mapped Springs</dt><dd id="st-springs">57</dd></div>
+            <div><dt>Tax Lots</dt><dd id="st-lots">29</dd></div>
+          </dl>
+          <div id="tract-note" class="tract-note">Live creek 37 mi · 12.9 mi shared with Ochoco National Forest</div>
+          <div class="title-by">
+            <span>Listed by Jake Polvi, POLVI, with Mason &amp; Morse</span>
+            <a class="badge badge-link" href="https://polvirealestate.com/ochoco-ranch-prineville-oregon/" target="_blank" rel="noopener noreferrer">Listing ↗</a>
+          </div>
+          <a class="cta" href="https://acrestage.com/#stage-now" target="_blank" rel="noopener">Stage a Listing on AcreStage.com →</a>
         </div>
-        <dl class="title-stats">
-          <div><dt>Acreage</dt><dd id="st-acres">35,132±</dd></div>
-          <div><dt>Elevation</dt><dd id="st-elev">3,536–6,063 ft</dd></div>
-          <div><dt>Mapped Springs</dt><dd id="st-springs">57</dd></div>
-          <div><dt>Tax Lots</dt><dd id="st-lots">29</dd></div>
-        </dl>
-        <div id="tract-note" class="tract-note">Live creek 37 mi · 12.9 mi shared with Ochoco National Forest</div>
-        <div class="title-by">
-          <span>Listed by Jake Polvi, POLVI, with Mason &amp; Morse</span>
-          <a class="badge badge-link" href="https://polvirealestate.com/ochoco-ranch-prineville-oregon/" target="_blank" rel="noopener noreferrer">Listing ↗</a>
-        </div>
-        <a class="cta" href="https://acrestage.com/#stage-now" target="_blank" rel="noopener">Stage a Listing on AcreStage.com →</a>
       </header>
 
       <!-- Top-Right Control Panel Toggle + Drawer -->
@@ -293,8 +298,25 @@
         </div>
       </section>
 
-      <!-- Bottom dock: caption, tools, viewpoints, disclaimer -->
+      <!-- Bottom dock: navigation hint, caption, tools, viewpoints, disclaimer -->
       <div class="dock">
+        <div id="nav-help-popup" class="nav-help hidden" role="dialog" aria-label="3D navigation controls">
+          <div class="nav-help-head">
+            <span class="nav-help-title">How to Explore in 3D</span>
+            <button id="btn-close-nav-help" class="icon-btn" title="Dismiss controls guide" aria-label="Dismiss controls guide">×</button>
+          </div>
+          <div class="nav-help-grid nav-help-desktop">
+            <div class="nav-help-item"><kbd>Left-drag</kbd><span>Orbit &amp; tilt</span></div>
+            <div class="nav-help-item"><kbd>Right-drag</kbd><span>Pan terrain</span></div>
+            <div class="nav-help-item"><kbd>Scroll</kbd><span>Zoom in / out</span></div>
+            <div class="nav-help-item"><kbd>Click land</kbd><span>Inspect slope</span></div>
+          </div>
+          <div class="nav-help-grid nav-help-touch">
+            <div class="nav-help-item"><kbd>1 finger</kbd><span>Orbit &amp; tilt</span></div>
+            <div class="nav-help-item"><kbd>2 fingers</kbd><span>Pan &amp; pinch zoom</span></div>
+            <div class="nav-help-item"><kbd>Tap land</kbd><span>Inspect slope</span></div>
+          </div>
+        </div>
         <div id="preset-caption" class="preset-caption" aria-live="polite"></div>
         <a class="cta cta-dock" href="https://acrestage.com/#stage-now" target="_blank" rel="noopener">Stage a Listing on AcreStage.com →</a>
         <div class="tools" role="group" aria-label="Tools">
@@ -303,6 +325,7 @@
           <button class="chip" id="btn-topo" aria-pressed="false">Topo Lines</button>
           <button class="chip" id="btn-film">Ranch Film</button>
           <button class="chip" id="btn-share">Share View</button>
+          <button class="chip chip-help" id="btn-nav-help" aria-pressed="false" title="Mouse &amp; touch controls" aria-label="Mouse and touch controls">?</button>
           <button class="chip chip-layers" id="btn-layers">Layers</button>
         </div>
         <nav class="hud-presets" id="presets" aria-label="Camera viewpoints"></nav>
