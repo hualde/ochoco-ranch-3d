@@ -1,0 +1,718 @@
+{
+ "property": {
+  "name": "Ochoco Ranch",
+  "acres": 35132,
+  "price": "$46,000,000",
+  "county": "Crook County, Oregon",
+  "town": "Prineville, Oregon",
+  "brokerage": "POLVI",
+  "agent": "Jake Polvi",
+  "listingUrl": "https://polvirealestate.com/ochoco-ranch-prineville-oregon/",
+  "elevationRangeFt": [
+   3536,
+   6063
+  ],
+  "assessedAcres": 35380,
+  "gisAcres": 34816,
+  "taxLots": 29,
+  "creekMiles": 37.3,
+  "mappedSprings": 57,
+  "publicBoundaryMiles": {
+   "BLM public land": 0.0,
+   "Ochoco National Forest": 12.9
+  }
+ },
+ "origin": {
+  "lon": -120.4962,
+  "lat": 44.27021,
+  "mPerDegLon": 79841.34703439777,
+  "mPerDegLat": 111118.69436991907,
+  "baseElevationM": 1077.64
+ },
+ "inner": {
+  "minE": -10656.0,
+  "maxE": 10656.0,
+  "minN": -10656.0,
+  "maxN": 10656.0,
+  "nx": 1777,
+  "nz": 1777,
+  "minElevM": 970.4573974609375,
+  "maxElevM": 2112.34619140625,
+  "step": 12.0
+ },
+ "outer": {
+  "minE": -35136.0,
+  "maxE": 35136.0,
+  "minN": -35136.0,
+  "maxN": 35136.0,
+  "nx": 977,
+  "nz": 977,
+  "minElevM": 746.7777709960938,
+  "maxElevM": 2110.761962890625,
+  "step": 72.0,
+  "holeCol0": 340,
+  "holeCol1": 636,
+  "holeRow0": 340,
+  "holeRow1": 636
+ },
+ "sky": {
+  "minE": -129600.0,
+  "maxE": 129600.0,
+  "minN": -129600.0,
+  "maxN": 129600.0,
+  "nx": 721,
+  "nz": 721,
+  "minElevM": -1850.4036865234375,
+  "maxElevM": 2461.5537109375,
+  "step": 360.0
+ },
+ "blockSize": 1776.0,
+ "blocks": [
+  [
+   5,
+   1
+  ],
+  [
+   6,
+   1
+  ],
+  [
+   6,
+   2
+  ],
+  [
+   7,
+   3
+  ],
+  [
+   7,
+   5
+  ],
+  [
+   7,
+   6
+  ],
+  [
+   3,
+   9
+  ],
+  [
+   10,
+   3
+  ]
+ ],
+ "chm": {
+  "nx": 1408,
+  "nz": 1408,
+  "maxHeightM": 43.35
+ },
+ "trees": {
+  "heightStep": 0.17,
+  "coreScale": 0.345,
+  "panoramaScale": 1.0
+ },
+ "stats": {
+  "treeCount": 1236407,
+  "hydroSegments": 2108,
+  "roadsCount": 475,
+  "buildingsCount": 197
+ },
+ "qualityAudit": {
+  "totalTrees": 1236407,
+  "onRanchTrees": 685923,
+  "crownsDetected": 4249282,
+  "juniper": 198891,
+  "ponderosaPine": 777798,
+  "fir": 231843,
+  "aspenCottonwood": 4926,
+  "willowAlder": 2914,
+  "sagebrushShrub": 14250,
+  "larch": 2776,
+  "deadTree": 3009,
+  "crownsTouchingWolfAndOchocoCreeks": 0,
+  "crownsTouchingOtherCreeks": 0,
+  "crownsTouchingSeasonalDraws": 0,
+  "crownsTouchingPonds": 0,
+  "crownsTouchingRoads": 0,
+  "crownsTouchingRoofs": 0,
+  "waterPolygonsChecked": 82,
+  "streamSegmentsChecked": 2108,
+  "roadsChecked": 180,
+  "roofsChecked": 197
+ },
+ "anchors": {
+  "highPoint": [
+   7424.0,
+   5248.0
+  ],
+  "creeks": [
+   {
+    "name": "Wolf Creek",
+    "at": [
+     -297.4,
+     8002.2
+    ]
+   },
+   {
+    "name": "Wolf Creek",
+    "at": [
+     1732.0,
+     5424.6
+    ]
+   },
+   {
+    "name": "Horse Heaven Creek",
+    "at": [
+     7452.1,
+     -2199.1
+    ]
+   },
+   {
+    "name": "Crusher Creek",
+    "at": [
+     7498.6,
+     787.0
+    ]
+   },
+   {
+    "name": "Tamarack Creek",
+    "at": [
+     5120.0,
+     -1108.0
+    ]
+   },
+   {
+    "name": "Wickiup Creek",
+    "at": [
+     -1854.6,
+     -4324.0
+    ]
+   },
+   {
+    "name": "Boardtree Creek",
+    "at": [
+     2752.0,
+     4892.0
+    ]
+   },
+   {
+    "name": "Cadle Creek",
+    "at": [
+     844.0,
+     1928.0
+    ]
+   },
+   {
+    "name": "Sheep Creek",
+    "at": [
+     2872.9,
+     2596.0
+    ]
+   }
+  ],
+  "peaks": [
+   [
+    "Wildcat Mountain",
+    -4196,
+    17534,
+    0
+   ],
+   [
+    "Rocky Butte",
+    -8826,
+    13527,
+    0
+   ],
+   [
+    "Pollard Butte",
+    2244,
+    -4648,
+    5163
+   ],
+   [
+    "South Point",
+    11567,
+    3766,
+    0
+   ],
+   [
+    "Duncan Butte",
+    6815,
+    10306,
+    0
+   ],
+   [
+    "Koch Butte",
+    472,
+    12955,
+    0
+   ],
+   [
+    "Polk Butte",
+    11260,
+    -17144,
+    0
+   ],
+   [
+    "Gerow Butte",
+    2876,
+    -760,
+    5692
+   ],
+   [
+    "Mahogany Butte",
+    -12185,
+    12013,
+    0
+   ],
+   [
+    "Joe Butte",
+    7293,
+    -10286,
+    0
+   ],
+   [
+    "Prairie Hill",
+    11685,
+    -3858,
+    0
+   ],
+   [
+    "Winter Butte",
+    12900,
+    9406,
+    0
+   ],
+   [
+    "Lucky Butte",
+    9080,
+    -3588,
+    5415
+   ],
+   [
+    "Line Butte",
+    8644,
+    1336,
+    5937
+   ],
+   [
+    "Coyote Butte",
+    -5853,
+    -18737,
+    0
+   ],
+   [
+    "Howard Butte",
+    7436,
+    5252,
+    6063
+   ],
+   [
+    "Cadle Butte",
+    -1864,
+    -1248,
+    5104
+   ],
+   [
+    "Green Mountain",
+    -15786,
+    19066,
+    0
+   ],
+   [
+    "Indian Butte",
+    19146,
+    17462,
+    0
+   ],
+   [
+    "Sheep Creek Butte",
+    4860,
+    1220,
+    5673
+   ],
+   [
+    "Valpey Butte",
+    -1564,
+    2484,
+    5045
+   ],
+   [
+    "Lutsey Point",
+    18848,
+    -1446,
+    0
+   ],
+   [
+    "O'Neil Butte",
+    9392,
+    12699,
+    0
+   ],
+   [
+    "Round Mountain",
+    11954,
+    13556,
+    0
+   ],
+   [
+    "North Point",
+    9060,
+    7508,
+    6729
+   ],
+   [
+    "Coyle Butte",
+    8607,
+    19543,
+    0
+   ],
+   [
+    "Pilot Butte",
+    -6144,
+    -6036,
+    5782
+   ],
+   [
+    "Sulphur Spring Butte",
+    3656,
+    3408,
+    4943
+   ],
+   [
+    "Hawkins Butte",
+    2088,
+    7568,
+    4665
+   ]
+  ],
+  "sky": [
+   [
+    "South Sister",
+    -101662,
+    -18520,
+    10358
+   ],
+   [
+    "Middle Sister",
+    -102824,
+    -13526,
+    10047
+   ],
+   [
+    "North Sister",
+    -101873,
+    -11511,
+    10085
+   ],
+   [
+    "Mount Jefferson",
+    -104056,
+    44892,
+    10497
+   ],
+   [
+    "Mount Hood",
+    -95777,
+    122582,
+    11249
+   ],
+   [
+    "Broken Top",
+    -96065,
+    -20820,
+    9175
+   ],
+   [
+    "Mount Bachelor",
+    -95218,
+    -32317,
+    9065
+   ]
+  ],
+  "springs": [
+   [
+    -4011.2,
+    -3565.8
+   ],
+   [
+    -2271.3,
+    -4389.4
+   ],
+   [
+    -1890.2,
+    -2693.2
+   ],
+   [
+    -764.3,
+    -620.5
+   ],
+   [
+    -570.9,
+    -3933.7
+   ],
+   [
+    935.8,
+    -927.5
+   ],
+   [
+    1375.1,
+    -2028.4
+   ],
+   [
+    1806.8,
+    -4089.5
+   ],
+   [
+    1841.8,
+    -1973.7
+   ],
+   [
+    -4332.3,
+    -3336.1
+   ],
+   [
+    -2055.7,
+    -3538.5
+   ],
+   [
+    -5034.7,
+    -4293.6
+   ],
+   [
+    4458.4,
+    -920.9
+   ],
+   [
+    5255.3,
+    733.0
+   ],
+   [
+    5321.8,
+    -3626.3
+   ],
+   [
+    7006.6,
+    1158.6
+   ],
+   [
+    7330.2,
+    889.6
+   ],
+   [
+    8473.1,
+    -622.1
+   ],
+   [
+    7984.4,
+    -628.5
+   ],
+   [
+    2725.0,
+    -2369.2
+   ],
+   [
+    6014.9,
+    574.9
+   ],
+   [
+    4726.5,
+    -2162.1
+   ],
+   [
+    -7379.0,
+    -5247.7
+   ],
+   [
+    -7265.5,
+    -4582.8
+   ],
+   [
+    -7035.6,
+    -4209.4
+   ],
+   [
+    -5091.8,
+    -3189.4
+   ],
+   [
+    -7659.2,
+    -2972.5
+   ],
+   [
+    -3981.9,
+    -2658.4
+   ],
+   [
+    5765.5,
+    1572.7
+   ],
+   [
+    6137.3,
+    6997.1
+   ],
+   [
+    6518.7,
+    4612.2
+   ],
+   [
+    6742.1,
+    5915.7
+   ],
+   [
+    7150.1,
+    4951.4
+   ],
+   [
+    7495.3,
+    2289.5
+   ],
+   [
+    8693.2,
+    4046.1
+   ],
+   [
+    5519.7,
+    1583.4
+   ],
+   [
+    8707.6,
+    5224.1
+   ],
+   [
+    6216.2,
+    5910.2
+   ],
+   [
+    5642.5,
+    1734.6
+   ],
+   [
+    5618.8,
+    1427.2
+   ],
+   [
+    6595.0,
+    4555.8
+   ],
+   [
+    6450.6,
+    6894.2
+   ],
+   [
+    2778.8,
+    -70.9
+   ],
+   [
+    1822.2,
+    -12.3
+   ],
+   [
+    3747.8,
+    273.2
+   ],
+   [
+    -609.3,
+    494.2
+   ],
+   [
+    1544.3,
+    709.5
+   ],
+   [
+    1411.6,
+    1078.7
+   ],
+   [
+    2445.8,
+    1261.9
+   ],
+   [
+    849.1,
+    1922.3
+   ],
+   [
+    4784.5,
+    2234.7
+   ],
+   [
+    -149.1,
+    3743.5
+   ],
+   [
+    577.6,
+    3937.4
+   ],
+   [
+    4494.9,
+    3694.3
+   ],
+   [
+    4155.4,
+    5744.7
+   ],
+   [
+    674.3,
+    6504.4
+   ],
+   [
+    3676.7,
+    5805.6
+   ]
+  ]
+ },
+ "horizon": [
+  {
+   "kind": "jet",
+   "title": "Prineville Airport (PRZ)",
+   "sub": "Jet A \u00b7 5,405 ft runway",
+   "at": [
+    -32559,
+    1866
+   ],
+   "drive": "20 mi west"
+  },
+  {
+   "kind": "jet",
+   "title": "Redmond Municipal (RDM)",
+   "sub": "Private-jet FBO \u00b7 7,038 ft runway \u00b7 airline service",
+   "at": [
+    -52200,
+    -1801
+   ],
+   "drive": "32 mi west"
+  },
+  {
+   "kind": "jet",
+   "title": "Bend Municipal (BDN)",
+   "sub": "Business aviation",
+   "at": [
+    -56192,
+    -19525
+   ],
+   "drive": "37 mi west-southwest"
+  },
+  {
+   "kind": "town",
+   "title": "Prineville, Oregon",
+   "sub": "County seat",
+   "at": [
+    -27009,
+    3294
+   ],
+   "drive": "17 mi west"
+  }
+ ],
+ "sources": [
+  "Crook County GIS open tax lots",
+  "USGS 3DEP 1 m lidar elevation (OR SouthEast 2022)",
+  "USDA NAIP, July 2024, 4-band",
+  "Meta / WRI canopy height v2",
+  "LANDFIRE 2023 vegetation types",
+  "USGS NHD, re-traced on lidar",
+  "USGS PAD-US",
+  "USGS GNIS",
+  "FEMA / ORNL USA Structures",
+  "OpenStreetMap contributors"
+ ]
+}

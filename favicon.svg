@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <rect width="128" height="128" rx="26" fill="#0D131A"/>
+  <!-- Isometric 3D Parcel Stage Plinth -->
+  <path d="M22 76L64 99L106 76" stroke="#F4F6F8" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M22 76V86L64 109L106 86V76" stroke="#F4F6F8" stroke-opacity="0.72" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M64 99V109" stroke="#F4F6F8" stroke-opacity="0.72" stroke-width="2.8" stroke-linecap="round"/>
+  <!-- Faceted 3D Topographic Mountain Relief in Brushed Brass -->
+  <path d="M22 76L48 43L64 31L83 46L106 76" stroke="#EAB95C" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M64 31L58 55L64 99" stroke="#EAB95C" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M48 43L58 55L40 73" stroke="#EAB95C" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M83 46L73 61L88 77" stroke="#EAB95C" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M58 55L73 61L64 99" stroke="#EAB95C" stroke-opacity="0.78" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
